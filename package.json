@@ -34,7 +34,7 @@
     "prettier-plugin-svelte": "^3.5.2",
     "sass": "^1.108.2",
     "satori": "^0.10.14",
-    "sharp": "^0.33.5",
+    "sharp": "^0.35.5",
     "svelte": "^5.60.2",
     "svelte-check": "^3.8.6",
     "sveltekit-superforms": "^2.31.0",

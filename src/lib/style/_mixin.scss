@@ -10,7 +10,7 @@ $breakpoints: (
 // smの場合640px以上のときにスタイルが適用される
 // @include media(sm) {...style}
 @mixin media($breakpoint) {
-  @media #{map-get($breakpoints, $breakpoint)} {
+  @media #{map.get($breakpoints, $breakpoint)} {
     @content;
   }
 }
